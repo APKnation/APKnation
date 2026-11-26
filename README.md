@@ -34,7 +34,6 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 
 ### UI/UX Design
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Wireframing](https://img.shields.io/badge/Wireframing-8A2BE2?style=for-the-badge)
 
 ### Mobile Development
 
