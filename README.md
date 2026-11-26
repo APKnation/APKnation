@@ -3,7 +3,7 @@
 
 ## 🌟 Welcome to ⭐ APK NATION ⭐ Digital Hub!
 
-I’m a passionate **Software Developer** specializing in **Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, Spring Boot, Flutter, and Android**. I’m passionate about solving real-world problems, learning emerging technologies, and contributing to the software development and open-source community.
+I’m a passionate **Software Developer** specializing in **Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, FastAPI, GraphQL, Flutter, and Android**. I’m passionate about solving real-world problems, learning emerging technologies, and contributing to the software development and open-source community.
 
 
 ---
@@ -19,6 +19,8 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 
 ### Backend & APIs
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009639?style=for-the-badge&logo=rest&logoColor=white)
 
@@ -26,10 +28,8 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 ### Mobile Development
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
 ### DevOps & Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
