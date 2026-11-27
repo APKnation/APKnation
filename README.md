@@ -65,11 +65,11 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
   <!-- GitHub Stats & Top Languages (Side-by-Side) -->
   <p align="center">
     <a href="https://github.com/APKnation">
-      <img src="https://github-readme-stats.vercel.app/api?username=APKnation&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=false&border_radius=10" alt="APKnation GitHub Stats" height="195" />
+      <img src="https://github-readme-stats.vercel.app/api?username=APKnation&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=false&border_radius=10&cache_seconds=1800" alt="APKnation GitHub Stats" height="195" />
     </a>
     &nbsp;&nbsp;
     <a href="https://github.com/APKnation">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=APKnation&layout=donut&theme=tokyonight&hide_border=false&border_radius=10" alt="Top Languages by Commit" height="195" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=APKnation&layout=donut&theme=tokyonight&hide_border=false&border_radius=10&cache_seconds=1800" alt="Top Languages by Commit" height="195" />
     </a>
   </p>
 
