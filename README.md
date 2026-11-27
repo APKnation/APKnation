@@ -82,6 +82,21 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [KilimoBora](https://github.com/APKnation/KilimoBora) | Multi-tenant smart-agriculture platform for Tanzanian farmers: market intelligence, crop recommendations, buyer connections, English/Swahili | React, NestJS, TypeORM, PostgreSQL |
+| [Movie Booking System](https://github.com/APKnation/movie-booking-system) | Full-stack movie ticket booking with a NestJS backend | TypeScript, NestJS |
+| [Moova](https://github.com/APKnation/Moova) · [code](https://github.com/APKnation/Moova) | Web app, live demo | React, TypeScript |
+| [GitHub Repository Tracker](https://github.com/APKnation/github-repo-tracker) · [code](https://github.com/APKnation/github-repo-tracker) | Track GitHub repositories, live demo | React, TypeScript, Vite |
+| [Books Finder](https://github.com/APKnation/books-finder) · [code](https://github.com/APKnation/books-finder) | Search and browse books, live demo | React, TypeScript |
+| [Expenses Tracking System](https://github.com/APKnation/expenses-tracking-system) | Expense tracking API | NestJS, GraphQL, PostgreSQL, Docker |
+
+More on my [repositories page](https://github.com/APKnation?tab=repositories).
+
+---
+
 ## 🤝 Let's Connect!
 
 I'm always excited to collaborate with fellow developers, designers, and tech enthusiasts. Whether you want to contribute to my projects, discuss mobile development, or explore partnership opportunities, I'd love to hear from you!
