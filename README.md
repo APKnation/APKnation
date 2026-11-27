@@ -51,6 +51,37 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 
 ---
 
+## 📊 GitHub Analytics & Activity
+
+<div align="center">
+
+  <!-- Contribution Activity Graph -->
+  <a href="https://github.com/APKnation">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=APKnation&theme=tokyo-night&area=true&hide_border=false&border_radius=10&custom_title=APKnation's%20Contribution%20Activity%20Graph" alt="APKnation Contribution Activity Graph" width="98%" />
+  </a>
+
+  <br/><br/>
+
+  <!-- GitHub Stats & Top Languages (Side-by-Side) -->
+  <p align="center">
+    <a href="https://github.com/APKnation">
+      <img src="https://github-readme-stats.vercel.app/api?username=APKnation&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=false&border_radius=10" alt="APKnation GitHub Stats" height="195" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/APKnation">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=APKnation&layout=donut&theme=tokyonight&hide_border=false&border_radius=10" alt="Top Languages by Commit" height="195" />
+    </a>
+  </p>
+
+  <!-- Streak Stats Card -->
+  <a href="https://github.com/APKnation">
+    <img src="https://streak-stats.demolab.com/?user=APKnation&theme=tokyonight&hide_border=false&border_radius=10" alt="APKnation GitHub Streak Stats" width="98%" />
+  </a>
+
+</div>
+
+---
+
 ## 🤝 Let's Connect!
 
 I'm always excited to collaborate with fellow developers, designers, and tech enthusiasts. Whether you want to contribute to my projects, discuss mobile development, or explore partnership opportunities, I'd love to hear from you!
