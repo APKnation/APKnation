@@ -86,12 +86,14 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [KilimoBora](https://github.com/APKnation/KilimoBora) | Multi-tenant smart-agriculture platform for Tanzanian farmers: market intelligence, crop recommendations, buyer connections, English/Swahili | React, NestJS, TypeORM, PostgreSQL |
-| [Movie Booking System](https://github.com/APKnation/movie-booking-system) | Full-stack movie ticket booking with a NestJS backend | TypeScript, NestJS |
-| [Moova](https://github.com/APKnation/Moova) · [code](https://github.com/APKnation/Moova) | Web app, live demo | React, TypeScript |
-| [GitHub Repository Tracker](https://github.com/APKnation/github-repo-tracker) · [code](https://github.com/APKnation/github-repo-tracker) | Track GitHub repositories, live demo | React, TypeScript, Vite |
-| [Books Finder](https://github.com/APKnation/books-finder) · [code](https://github.com/APKnation/books-finder) | Search and browse books, live demo | React, TypeScript |
-| [Expenses Tracking System](https://github.com/APKnation/expenses-tracking-system) | Expense tracking API | NestJS, GraphQL, PostgreSQL, Docker |
+| [AfyaTrust](https://github.com/APKnation/afyatrust) · [code](https://github.com/APKnation/afyatrust) | Patient health record exchange platform across clinics with patient consent and tamper-evident audit trails | Angular, Django REST Framework, PostgreSQL, Ethereum |
+| [SFMP AgriMarket](https://github.com/APKnation/agriMarket) · [code](https://github.com/APKnation/agriMarket) | Sustainable Farm-to-Market platform connecting Tanzanian farmers with buyers, market intelligence & crop trade | Vue.js 3, Django REST Framework, PostgreSQL |
+| [e-Leseni](https://github.com/APKnation/e_leseni) · [code](https://github.com/APKnation/e_leseni) | Digital LGA licensing and permit issuance platform for Tanzanian municipal councils and business compliance | Django 5, Angular, PostgreSQL |
+| [Sura Yangu](https://github.com/APKnation/skincare-app) · [code](https://github.com/APKnation/skincare-app) | Certified beauty & skincare marketplace with intelligent skin diagnostic assessment and vendor stores | Flutter, Dart Shelf API, PostgreSQL |
+| [DAIRE Lender System](https://github.com/APKnation/lender-demo) · [code](https://github.com/APKnation/lender-demo) | Financial lending platform with loan originations, automated interest calculations, and portfolio risk management | Django 5, Angular, PostgreSQL |
+| [KAFUKA E-Commerce](https://github.com/APKnation/demo-ecommerce-with-vue) · [code](https://github.com/APKnation/demo-ecommerce-with-vue) | Multi-vendor electronics e-commerce platform with real-time inventory, vendor dashboards & checkout flows | Vue.js 3, Django REST Framework, PostgreSQL |
+| [SecureAuth 2-FA](https://github.com/APKnation/2-FA) · [code](https://github.com/APKnation/2-FA) | Authentication microservice featuring TOTP two-factor auth, Argon2id hashing, and rotating JWT token protection | FastAPI, SQLAlchemy, Pydantic, PostgreSQL |
+| [Hospital Resource MS](https://github.com/APKnation/Smart-Resource-Management-) · [code](https://github.com/APKnation/Smart-Resource-Management-) | Smart hospital and clinical resource management system (HRMS) tracking medical assets and facility allocations | Flutter, Dart, Supabase |
 
 More on my [repositories page](https://github.com/APKnation?tab=repositories).
 
