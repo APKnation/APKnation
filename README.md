@@ -1,8 +1,8 @@
 <div align="center">
-<img src="./assets/header.svg" alt="APK NATION: Software Developer, web and mobile application development" width="98%" />
+<img src="./assets/profile-header.svg" alt="APK NATION: Software Developer, web and mobile application development" width="98%" />
 </div>
 
-I’m a passionate **Software Developer** specializing in **Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, FastAPI, Spring Boot, GraphQL, Flutter, and Android**. I’m passionate about solving real-world problems, learning emerging technologies, and contributing to the software development and open-source community.
+I’m a passionate **Software Developer** specializing in **Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, FastAPI, Spring Boot, GraphQL, Flutter, and Android**. I’m passionate about solving real-world problems and learning emerging technologies.
 
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="98%" /></div>
