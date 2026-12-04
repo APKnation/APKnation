@@ -1,8 +1,6 @@
 <div align="center">
-<img src="./assets/header.svg" alt="APK NATION Digital Hub: Software Developer, web and mobile application development" width="98%" />
+<img src="./assets/header.svg" alt="APK NATION: Software Developer, web and mobile application development" width="98%" />
 </div>
-
-## 🌟 Welcome to ⭐ APK NATION ⭐ Digital Hub!
 
 I’m a passionate **Software Developer** specializing in **Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, FastAPI, Spring Boot, GraphQL, Flutter, and Android**. I’m passionate about solving real-world problems, learning emerging technologies, and contributing to the software development and open-source community.
 
