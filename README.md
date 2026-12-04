@@ -1,53 +1,39 @@
-
-
+<div align="center">
+<img src="./assets/header.svg" alt="APK NATION Digital Hub: Software Developer, web and mobile application development" width="98%" />
+</div>
 
 ## 🌟 Welcome to ⭐ APK NATION ⭐ Digital Hub!
 
 I’m a passionate **Software Developer** specializing in **Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, FastAPI, Spring Boot, GraphQL, Flutter, and Android**. I’m passionate about solving real-world problems, learning emerging technologies, and contributing to the software development and open-source community.
 
 
----
+<div align="center"><img src="./assets/divider.svg" alt="" width="98%" /></div>
 
 ## Technical Stack
 
 <div align="center">
   
   ### Frontend Development
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<img src="./assets/stack-frontend.svg" alt="React, Angular, Tailwind CSS" width="98%" />
 
 ### Backend & APIs
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009639?style=for-the-badge&logo=rest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<img src="./assets/stack-backend.svg" alt="Django, FastAPI, Spring Boot, GraphQL, PostgreSQL, REST API, Postman" width="98%" />
 
 ### Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+<img src="./assets/stack-data.svg" alt="Python, Pandas, Matplotlib, Excel" width="98%" />
 
 ### UI/UX Design
 <img src="./assets/figma-design.svg" alt="Figma: UI design, wireframing, prototyping and design systems" width="98%" />
 
 ### Mobile Development
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+<img src="./assets/stack-mobile.svg" alt="Android, Flutter, Dart" width="98%" />
 
 ### DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+<img src="./assets/stack-devops.svg" alt="Git, GitHub Actions" width="98%" />
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" alt="" width="98%" /></div>
 
 ## 📊 GitHub Analytics & Activity
 
@@ -78,32 +64,34 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 
 </div>
 
----
+<div align="center"><img src="./assets/divider.svg" alt="" width="98%" /></div>
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| [AfyaTrust](https://github.com/APKnation/afyatrust) · [code](https://github.com/APKnation/afyatrust) | Patient health record exchange platform across clinics with patient consent and tamper-evident audit trails | Angular, Django REST Framework, PostgreSQL, Ethereum |
-| [SFMP AgriMarket](https://github.com/APKnation/agriMarket) · [code](https://github.com/APKnation/agriMarket) | Sustainable Farm-to-Market platform connecting Tanzanian farmers with buyers, market intelligence & crop trade | Vue.js 3, Django REST Framework, PostgreSQL |
-| [e-Leseni](https://github.com/APKnation/e_leseni) · [code](https://github.com/APKnation/e_leseni) | Digital LGA licensing and permit issuance platform for Tanzanian municipal councils and business compliance | Django 5, Angular, PostgreSQL |
-| [Sura Yangu](https://github.com/APKnation/skincare-app) · [code](https://github.com/APKnation/skincare-app) | Certified beauty & skincare marketplace with intelligent skin diagnostic assessment and vendor stores | Flutter, Dart Shelf API, PostgreSQL |
-| [DAIRE Lender System](https://github.com/APKnation/lender-demo) · [code](https://github.com/APKnation/lender-demo) | Financial lending platform with loan originations, automated interest calculations, and portfolio risk management | Django 5, Angular, PostgreSQL |
-| [KAFUKA E-Commerce](https://github.com/APKnation/demo-ecommerce-with-vue) · [code](https://github.com/APKnation/demo-ecommerce-with-vue) | Multi-vendor electronics e-commerce platform with real-time inventory, vendor dashboards & checkout flows | Vue.js 3, Django REST Framework, PostgreSQL |
-| [SecureAuth 2-FA](https://github.com/APKnation/2-FA) · [code](https://github.com/APKnation/2-FA) | Authentication microservice featuring TOTP two-factor auth, Argon2id hashing, and rotating JWT token protection | FastAPI, SQLAlchemy, Pydantic, PostgreSQL |
-| [Hospital Resource MS](https://github.com/APKnation/Smart-Resource-Management-) · [code](https://github.com/APKnation/Smart-Resource-Management-) | Smart hospital and clinical resource management system (HRMS) tracking medical assets and facility allocations | Flutter, Dart, Supabase |
+<div align="center">
+<a href="https://github.com/APKnation/afyatrust"><img src="./assets/project-afyatrust.svg" alt="AfyaTrust: Patient health record exchange platform across clinics with patient consent and tamper-evident audit trails (Angular, Django REST Framework, PostgreSQL, Ethereum)" width="49%" /></a>
+<a href="https://github.com/APKnation/agriMarket"><img src="./assets/project-sfmp-agrimarket.svg" alt="SFMP AgriMarket: Sustainable Farm-to-Market platform connecting Tanzanian farmers with buyers, market intelligence & crop trade (Vue.js 3, Django REST Framework, PostgreSQL)" width="49%" /></a>
+<a href="https://github.com/APKnation/e_leseni"><img src="./assets/project-e-leseni.svg" alt="e-Leseni: Digital LGA licensing and permit issuance platform for Tanzanian municipal councils and business compliance (Django 5, Angular, PostgreSQL)" width="49%" /></a>
+<a href="https://github.com/APKnation/skincare-app"><img src="./assets/project-sura-yangu.svg" alt="Sura Yangu: Certified beauty & skincare marketplace with intelligent skin diagnostic assessment and vendor stores (Flutter, Dart Shelf API, PostgreSQL)" width="49%" /></a>
+<a href="https://github.com/APKnation/lender-demo"><img src="./assets/project-daire-lender-system.svg" alt="DAIRE Lender System: Financial lending platform with loan originations, automated interest calculations, and portfolio risk management (Django 5, Angular, PostgreSQL)" width="49%" /></a>
+<a href="https://github.com/APKnation/demo-ecommerce-with-vue"><img src="./assets/project-kafuka-e-commerce.svg" alt="KAFUKA E-Commerce: Multi-vendor electronics e-commerce platform with real-time inventory, vendor dashboards & checkout flows (Vue.js 3, Django REST Framework, PostgreSQL)" width="49%" /></a>
+<a href="https://github.com/APKnation/2-FA"><img src="./assets/project-secureauth-2-fa.svg" alt="SecureAuth 2-FA: Authentication microservice featuring TOTP two-factor auth, Argon2id hashing, and rotating JWT token protection (FastAPI, SQLAlchemy, Pydantic, PostgreSQL)" width="49%" /></a>
+<a href="https://github.com/APKnation/Smart-Resource-Management-"><img src="./assets/project-hospital-resource-ms.svg" alt="Hospital Resource MS: Smart hospital and clinical resource management system (HRMS) tracking medical assets and facility allocations (Flutter, Dart, Supabase)" width="49%" /></a>
+</div>
 
 More on my [repositories page](https://github.com/APKnation?tab=repositories).
 
----
+<div align="center"><img src="./assets/divider.svg" alt="" width="98%" /></div>
 
 ## 🤝 Let's Connect!
 
 I'm always excited to collaborate with fellow developers, designers, and tech enthusiasts. Whether you want to contribute to my projects, discuss mobile development, or explore partnership opportunities, I'd love to hear from you!
 
-- **Email:** atanasikafuka@gmail.com
--  **Portfolio:** https://apknation.netlify.app/
--  **LinkedIn:** https://linkedin.com/in
+<div align="center">
+<a href="mailto:atanasikafuka@gmail.com"><img src="./assets/contact-email.svg" alt="Email: atanasikafuka@gmail.com" width="32%" /></a>
+<a href="https://apknation.netlify.app/"><img src="./assets/contact-portfolio.svg" alt="Portfolio" width="32%" /></a>
+<a href="https://linkedin.com/in"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" width="32%" /></a>
+</div>
 
 
 # 🏆 Achievements
@@ -114,7 +102,7 @@ I'm always excited to collaborate with fellow developers, designers, and tech en
 
 </div>
 
-⭐ **If you find our projects helpful, consider giving us a star!** ⭐
-
----
+<div align="center">
+<img src="./assets/footer.svg" alt="If you find our projects helpful, consider giving us a star!" width="98%" />
+</div>
 
