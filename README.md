@@ -33,9 +33,7 @@ I’m a passionate **Software Developer** specializing in **Web and Mobile Appli
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ### UI/UX Design
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)
+<img src="./assets/figma-design.svg" alt="Figma: UI design, wireframing, prototyping and design systems" width="98%" />
 
 ### Mobile Development
 
