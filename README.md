@@ -1,3 +1,5 @@
+<div align="justify">
+
 # APK NATION
 
 I'm a **Software Developer** focused on building web and mobile applications. I enjoy turning ideas into practical solutions, working on both frontend and backend development, and creating applications that solve real-world problems.
@@ -79,3 +81,5 @@ I'm always learning, exploring new technologies and looking forward to working w
 ## Contact
 
 [Email](mailto:atanasikafuka@gmail.com) · [Portfolio](https://apknation.netlify.app/)
+
+</div>
