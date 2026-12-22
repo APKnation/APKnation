@@ -1,12 +1,13 @@
 # APK NATION
 
-I'm a **Software Developer** specializing in **web and mobile application development**. I build modern, responsive and user-focused applications, from the interface through to the API and database.
+I'm a **Software Developer** focused on building web and mobile applications. I enjoy turning ideas into practical solutions, working on both frontend and backend development, and creating applications that solve real-world problems.
 
-- **Web:** React, Angular, Vue.js and Tailwind CSS on the frontend, backed by Django, FastAPI or Spring Boot with REST and GraphQL APIs.
-- **Mobile:** Android and Flutter apps.
-- **What I build:** solutions to real-world problems in areas such as health, agriculture, local government services, lending and e-commerce.
+- **Web:** React, Angular, Vue.js, Tailwind CSS, Django, FastAPI and Spring Boot.
+- **Mobile:** Flutter and Android development.
+- **APIs & Databases:** REST, GraphQL and database integration.
+- **Interests:** Healthcare, agriculture, government services, fintech and e-commerce.
 
-I enjoy learning emerging technologies and I'm open to collaborating on projects.
+I'm always learning, exploring new technologies and looking forward to working with others on interesting projects.
 
 ## Tech Stack
 
